@@ -1,3 +1,0 @@
-### Download ZIP
-
-### Clone Git
